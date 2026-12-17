@@ -1,0 +1,27 @@
+{
+  "name": "キョウカショハイフ｜教科書の冊数・配布・転入生の予備",
+  "short_name": "キョウカショハイフ",
+  "description": "教科書：学年ごとに教科・書名・発行者（略称）・番号、届いた冊数（納品数）。学級：学年・組・人数。配布：学級ごとの冊数（人数分）、学級×教科書のチェック（配った・受領印）、学年の合計と届いた数の過不足。予備：届いた数−配った数−転入生に渡した",
+  "id": "/kyoukasho-haifu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
